@@ -5,7 +5,7 @@ const uri = process.env.MONGODB_URI;
 if (!uri) {
   throw new Error(' MONGODB_URI  is not defined');
 }
-
+//
 /**
  * Global is used here to maintain a cached connection across hot reloads
  * in development. This prevents connections growing exponentially
